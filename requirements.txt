@@ -1,0 +1,22 @@
+# Core multi-agent framework
+crewai
+crewai_tools
+
+# LangChain (base only — no openai package needed)
+langchain
+
+# Env
+python-dotenv
+
+# Finance data
+requests
+pandas
+yfinance
+pandas_market_calendars
+pytz
+
+# Vector store
+faiss-cpu
+
+# Web UI
+streamlit
